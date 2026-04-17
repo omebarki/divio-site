@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Divio — La division, pas à pas</title>
+    <meta
+      name="description"
+      content="Divio est une app mobile qui apprend la division en colonne aux enfants de 8 à 11 ans, pas à pas. Hors-ligne, sans publicité, sans tracking."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --paper: #faf7f2;
+        --ink: #2b2b33;
+        --line: #e6e0d6;
+        --primary: #4a7a5d;
+        --accent: #e89b5a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+        background: var(--paper);
+        color: var(--ink);
+        line-height: 1.6;
+      }
+      .wrap {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 64px 24px 96px;
+      }
+      header {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 48px;
+      }
+      .eyebrow {
+        text-transform: uppercase;
+        font-size: 11px;
+        letter-spacing: 0.22em;
+        font-weight: 700;
+        color: rgba(43, 43, 51, 0.4);
+        margin: 0 0 8px;
+      }
+      h1 {
+        font-size: 3.25rem;
+        font-weight: 800;
+        line-height: 1;
+        letter-spacing: -0.02em;
+        margin: 0;
+      }
+      h1 .dot {
+        color: var(--primary);
+      }
+      .tagline {
+        font-style: italic;
+        color: rgba(43, 43, 51, 0.6);
+        margin: 12px 0 0;
+        font-size: 1rem;
+      }
+      .mark {
+        width: 56px;
+        height: 56px;
+        border-radius: 8px;
+        background: #fff;
+        border: 1px solid var(--line);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.75rem;
+        font-weight: 700;
+        color: var(--primary);
+        transform: rotate(2deg);
+        box-shadow: 0 2px 8px rgba(43, 43, 51, 0.04);
+        flex-shrink: 0;
+      }
+      .divider {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 32px 0;
+      }
+      .divider::before,
+      .divider::after {
+        content: '';
+        flex: 1;
+        height: 1px;
+        background: var(--line);
+      }
+      .divider span {
+        font-style: italic;
+        font-size: 12px;
+        color: rgba(43, 43, 51, 0.4);
+      }
+      .intro {
+        font-size: 1.125rem;
+        margin: 0 0 32px;
+      }
+      ul.features {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 48px;
+      }
+      ul.features li {
+        padding: 8px 0 8px 28px;
+        position: relative;
+      }
+      ul.features li::before {
+        content: '÷';
+        position: absolute;
+        left: 0;
+        top: 8px;
+        color: var(--primary);
+        font-weight: 800;
+      }
+      section {
+        margin-top: 56px;
+      }
+      h2 {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin: 0 0 16px;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 16px;
+      }
+      .links a {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fff;
+        color: var(--ink);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: transform 0.15s ease, border-color 0.15s ease;
+      }
+      .links a:hover {
+        transform: translateY(-1px);
+        border-color: var(--primary);
+      }
+      footer {
+        margin-top: 80px;
+        padding-top: 24px;
+        border-top: 1px solid var(--line);
+        text-align: center;
+        color: rgba(43, 43, 51, 0.5);
+        font-size: 0.9rem;
+        font-style: italic;
+      }
+      footer a {
+        color: rgba(43, 43, 51, 0.7);
+        text-decoration: none;
+      }
+      footer a:hover {
+        color: var(--ink);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div>
+          <p class="eyebrow">App éducative — 8 à 11 ans</p>
+          <h1>Divio<span class="dot">.</span></h1>
+          <p class="tagline">La division, pas à pas.</p>
+        </div>
+        <div class="mark" aria-hidden="true">÷</div>
+      </header>
+
+      <div class="divider"><span>la division, posée comme à l'école</span></div>
+
+      <p class="intro">
+        Divio apprend la division en colonne aux enfants, pas à pas, sans
+        pression. L'app pose la division comme à l'école, met en surbrillance
+        les chiffres au bon moment, et pose une question simple à la fois.
+      </p>
+
+      <ul class="features">
+        <li>5 niveaux progressifs et un mode libre.</li>
+        <li>Potence (convention française) ou long division (convention anglo-saxonne).</li>
+        <li>Cinq langues : français, anglais, espagnol, italien, allemand.</li>
+        <li>100 % hors-ligne. Aucune donnée collectée.</li>
+        <li>Aucune publicité. Aucun achat intégré. Aucun tracking.</li>
+      </ul>
+
+      <section>
+        <h2>Liens</h2>
+        <div class="links">
+          <a href="./privacy/">Politique de confidentialité</a>
+          <a href="mailto:divio.myapp@gmail.com">Contact</a>
+        </div>
+      </section>
+
+      <footer>
+        <p>
+          Édité par Omar Mebarki · <a href="mailto:divio.myapp@gmail.com">divio.myapp@gmail.com</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

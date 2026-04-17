@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Divio</title>
+    <meta
+      name="description"
+      content="Divio's privacy policy. Divio is designed for children, runs fully offline, and collects no personal data."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --paper: #faf7f2;
+        --ink: #2b2b33;
+        --line: #e6e0d6;
+        --primary: #4a7a5d;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+        background: var(--paper);
+        color: var(--ink);
+        line-height: 1.7;
+      }
+      .wrap {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 48px 24px 96px;
+      }
+      .top {
+        font-size: 12px;
+        color: rgba(43, 43, 51, 0.5);
+        margin-bottom: 8px;
+      }
+      .top a {
+        color: rgba(43, 43, 51, 0.6);
+        text-decoration: none;
+      }
+      .top a:hover {
+        color: var(--ink);
+      }
+      h1 {
+        font-size: 2.25rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        margin: 0 0 8px;
+      }
+      .updated {
+        font-style: italic;
+        color: rgba(43, 43, 51, 0.55);
+        margin: 0 0 40px;
+        font-size: 0.95rem;
+      }
+      h2 {
+        font-size: 1.25rem;
+        font-weight: 700;
+        margin: 40px 0 12px;
+      }
+      h3 {
+        font-size: 1.05rem;
+        font-weight: 700;
+        margin: 32px 0 8px;
+      }
+      p,
+      ul {
+        margin: 0 0 16px;
+      }
+      ul {
+        padding-left: 24px;
+      }
+      ul li {
+        margin: 4px 0;
+      }
+      hr {
+        border: none;
+        border-top: 1px solid var(--line);
+        margin: 48px 0;
+      }
+      a {
+        color: var(--primary);
+      }
+      .lang-note {
+        font-size: 0.9rem;
+        color: rgba(43, 43, 51, 0.6);
+        padding: 12px 16px;
+        background: rgba(74, 122, 93, 0.06);
+        border-left: 3px solid var(--primary);
+        border-radius: 4px;
+        margin: 0 0 32px;
+      }
+      footer {
+        margin-top: 64px;
+        padding-top: 24px;
+        border-top: 1px solid var(--line);
+        text-align: center;
+        color: rgba(43, 43, 51, 0.5);
+        font-size: 0.9rem;
+        font-style: italic;
+      }
+      footer a {
+        color: rgba(43, 43, 51, 0.7);
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <p class="top"><a href="../">← Back to Divio</a></p>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: April 16, 2026</p>
+
+      <p class="lang-note">
+        The same content is available in the app under <strong>About → Privacy
+        policy</strong>, in five languages (FR, EN, ES, IT, DE). Version française
+        résumée en bas de page.
+      </p>
+
+      <p>
+        Divio is designed for children. It runs entirely offline and collects no
+        personal data. This document is the authoritative public version,
+        referenced in the App Store Connect and Google Play Console listings.
+      </p>
+
+      <h2>1. No data collection</h2>
+      <p>
+        Divio collects, transmits and stores no personal data. No account is
+        required. Nothing leaves your device.
+      </p>
+
+      <h2>2. No network connection</h2>
+      <p>
+        The app makes no network requests. Every division is computed locally on
+        your device. You can use Divio in airplane mode.
+      </p>
+
+      <h2>3. No analytics, no advertising, no in-app purchases</h2>
+      <p>
+        Divio includes no analytics tools, no third-party trackers, no
+        advertising and no in-app purchases. The application embeds no
+        third-party SDKs beyond Capacitor (the wrapper used to deliver the web
+        build to iOS and Android), which is not used to collect or transmit any
+        data.
+      </p>
+
+      <h2>4. Locally stored data</h2>
+      <p>
+        Your preferences (language, display method, sound, decimal precision)
+        and your progress (completed levels) are saved only on your device, in a
+        sandboxed storage area private to the application
+        (<code>@capacitor/preferences</code>, backed by <code>UserDefaults</code>
+        on iOS and <code>SharedPreferences</code> on Android). This data:
+      </p>
+      <ul>
+        <li>never leaves the device,</li>
+        <li>is not accessible to other apps,</li>
+        <li>is removed automatically when you uninstall Divio,</li>
+        <li>can be wiped at any time from <strong>Settings → Reset</strong>.</li>
+      </ul>
+
+      <h2>5. System permissions</h2>
+      <p>Divio requests no sensitive permission. It does not access:</p>
+      <ul>
+        <li>contacts,</li>
+        <li>camera,</li>
+        <li>microphone,</li>
+        <li>location,</li>
+        <li>photos or files outside its sandbox,</li>
+        <li>push notification tokens,</li>
+        <li>advertising identifiers (IDFA, GAID).</li>
+      </ul>
+      <p>
+        The Android manifest declares
+        <code>android.permission.INTERNET</code> because the platform requires
+        it by default for WebView-backed apps.
+        <strong>No code path in Divio uses this permission</strong>: there are
+        no <code>fetch()</code>, <code>XMLHttpRequest</code>,
+        <code>WebSocket</code> or external resource loads anywhere in the
+        bundle. Fonts and images are bundled inside the application package.
+      </p>
+
+      <h2>6. Children and compliance</h2>
+      <p>
+        Divio is designed in accordance with the European General Data
+        Protection Regulation (GDPR), its specific provisions for minors, and
+        the United States Children's Online Privacy Protection Act (COPPA).
+        Because no personal data is processed, the legal grounds for processing
+        under these regulations are not engaged.
+      </p>
+
+      <h2>7. Third-party services</h2>
+      <p>
+        Divio uses <strong>no third-party service</strong>. There is no SSO, no
+        payment processor, no CDN call, no font CDN, no error reporting service,
+        no crash reporter, no remote configuration.
+      </p>
+
+      <h2>8. Changes to this policy</h2>
+      <p>
+        Any update to this policy will be published on this page and embedded in
+        a new version of the application. The "Last updated" date at the top of
+        this document indicates the latest revision.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        If you have questions about this privacy policy or about Divio's privacy
+        practices, please contact:
+      </p>
+      <ul>
+        <li><strong>Publisher</strong>: Omar Mebarki</li>
+        <li>
+          <strong>Email</strong>:
+          <a href="mailto:divio.myapp@gmail.com">divio.myapp@gmail.com</a>
+        </li>
+      </ul>
+
+      <hr />
+
+      <h2>Politique de confidentialité (version française résumée)</h2>
+      <p>
+        Divio est une application d'apprentissage de la division en colonne
+        destinée aux enfants de 8 à 11 ans. Elle fonctionne entièrement
+        hors-ligne et ne collecte aucune donnée personnelle.
+      </p>
+      <ul>
+        <li>Aucune donnée collectée, transmise ou partagée.</li>
+        <li>Aucun compte requis.</li>
+        <li>Aucune connexion réseau utilisée.</li>
+        <li>Aucune analytique, aucune publicité, aucun achat intégré.</li>
+        <li>Aucun SDK tiers de tracking.</li>
+        <li>
+          Préférences et progression stockées localement, dans un espace privé à
+          l'application, effaçables depuis Paramètres → Réinitialiser ou par
+          désinstallation.
+        </li>
+        <li>Conforme RGPD et COPPA.</li>
+      </ul>
+      <p>
+        <strong>Contact</strong> : Omar Mebarki —
+        <a href="mailto:divio.myapp@gmail.com">divio.myapp@gmail.com</a>
+      </p>
+
+      <footer>
+        <p>
+          <a href="../">Divio</a> · Édité par Omar Mebarki
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
